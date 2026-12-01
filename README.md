@@ -4,6 +4,6 @@ using namespace std;
 
 int main(){
 int n;
-cout<<
+cout<<"Enter you age in n"
 return 0;
 }
