@@ -5,6 +5,6 @@ using namespace std;
 int main(){
 int n;
 cout<<"Enter you age in n";
-cin>>
+cin>>n
 return 0;
 }
