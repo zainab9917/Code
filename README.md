@@ -6,6 +6,6 @@ int main(){
 int n;
 cout<<"Enter you age in n";
 cin>>n
-cout<<"enter your age"
+cout<<"enter your age";
 return 0;
 }
