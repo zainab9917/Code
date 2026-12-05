@@ -8,6 +8,6 @@ cout<<"Enter you age in n";
 cin>>n;
 cout<<"enter your age";
 cin>>age;
-cout<<"enter your";
+cout<<"enter your birth year";
 return 0;
 }
