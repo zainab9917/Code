@@ -9,5 +9,6 @@ cin>>n;
 cout<<"enter your age";
 cin>>age;
 cout<<"enter your birth year";
+cin
 return 0;
 }
