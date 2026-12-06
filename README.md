@@ -10,6 +10,6 @@ cout<<"enter your age";
 cin>>age;
 cout<<"enter your birth year";
 cin>>birthYear;
-for(
+for(int
 return 0;
 }
