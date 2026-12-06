@@ -11,7 +11,7 @@ cin>>age;
 cout<<"enter your birth year";
 cin>>birthYear;
 for(int i;i<0;i<n){
-if(n
+if(n=
 }
 return 0;
 }
