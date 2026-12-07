@@ -13,5 +13,6 @@ cin>>birthYear;
 for(int i;i<0;i<n){
 if(n==2%0){
 }
+}
 return 0;
 }
