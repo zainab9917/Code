@@ -12,7 +12,7 @@ cout<<"enter your birth year";
 cin>>birthYear;
 for(int i;i<0;i<n){
 if(n==2%0){
-cout<<"the number";
+cout<<"the number is";
 }
 }
 return 0;
