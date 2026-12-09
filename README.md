@@ -14,7 +14,7 @@ for(int i;i<0;i<n){
 if(n==2%0){
 cout<<"the number is even";
 }
-else
+else{
 }
 return 0;
 }
