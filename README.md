@@ -16,5 +16,6 @@ cout<<"the number is even";
 }
 else{
 }
+}
 return 0;
 }
