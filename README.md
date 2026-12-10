@@ -15,7 +15,7 @@ if(n==2%0){
 cout<<"the number is even";
 }
 else{
-cout<<"the number"
+cout<<"the number is"
 }
 
 return 0;
