@@ -17,7 +17,7 @@ cout<<"the number is even";
 else{
 cout<<"the number is odd";
 }
-cout..........
+cout<<..........
 
 return 0;
 }
