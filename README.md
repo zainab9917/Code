@@ -11,3 +11,4 @@ if(n <= 0) {
 cout << "Please enter a positive number.";
 return 0;
 }
+if(n % 2 == 0)
