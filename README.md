@@ -8,3 +8,4 @@ int main() {
 cout << "Enter a positive number: ";
 cin >> n;
 
+return 0;
