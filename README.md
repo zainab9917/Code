@@ -1,4 +1,4 @@
-# Code
+.# Code
 #include<iostream>
 using namespace std;
 
@@ -16,3 +16,4 @@ if(n % 2 == 0)
     else
 if(n % 5 == 0)
         cout << "Divisible by 5" << endl;
+.
