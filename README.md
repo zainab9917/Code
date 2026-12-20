@@ -17,4 +17,4 @@ if(n % 2 == 0)
 if(n % 5 == 0)
         cout << "Divisible by 5" << endl;
 .....
-.
+..
