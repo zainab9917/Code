@@ -15,4 +15,4 @@ if(n % 2 == 0)
  Number" << endl;
     else
 if(n % 5 == 0)
-        cout << "Divisible by 5" <<
+        cout << "Divisible by 5" <<endl;
